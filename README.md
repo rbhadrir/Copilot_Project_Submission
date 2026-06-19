@@ -4,6 +4,7 @@ Library of Copilot Prompts.docx - purpose is to view all used prompts at one pla
 Task 1 Email summary.docx - Proof for Task 1
 Task 1 Supply Chain Issues Review.docx - Proof for Task 1
 Task 2 Meeting Invite and Agenda (Supply Chain Issues Review).msg - Proof for Task 2
+Task 2 Meeting Invite and Agenda (Supply Chain Issues Review).png
 Task 2 Agenda (Supply Chain Issues Review) and Action Plan.docx - Proof for Task 2
 Task 3 Supply chain risk assessment data.xlsx - Proof for Task 3
 Task 3 Supply Chain Issue Analysis Report.docx - Proof for Task 3
@@ -60,6 +61,7 @@ Task 2 – Meeting Setup & Action Planning
 Refer to:
 
 Task 2 Meeting Invite and Agenda (.msg)
+Task 2 Meeting Invite and Agenda (Supply Chain Issues Review).png
 Task 2 Agenda and Action Plan (docx)
 
 
